@@ -1,0 +1,138 @@
+
+/* Width and height of the sprite image. The API provides a 96x96 pixel image. */
+* {
+  box-sizing: border-box;
+}
+
+/* Basic page appearance. */
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+  background: white;
+}
+
+/* Outer box around the entire app. */
+.app {
+  max-width: 1060px;
+  margin: 12px auto;
+  padding: 28px 32px 30px;
+  border: 3px solid #555;
+  border-radius: 9px;
+}
+
+h1 {
+  margin: 0 0 22px;
+  font-size: 40px;
+}
+
+/*
+Put the two text inputs and Battle button in one row.
+1fr means each input gets a flexible share of available space.
+*/
+#battle-form {ss
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 16px;
+}
+
+/* styling for text inputs and buttons. */
+input,
+button {
+  min-width: 0;
+  padding: 10px 14px;
+  font: inherit;
+  font-size: 20px;
+  border: 2px solid #777;
+  border-radius: 4px;
+  background: #f5f5f5;
+}
+
+input {
+  background: white;
+}
+
+.message {
+  min-height: 0;
+  margin: 20px 0;
+  padding: 10px 14px;
+  color: #777;
+}
+
+.message:not(:empty) {
+  border: 2px dashed #999;
+}
+
+/* Count on the left, Clear All on the right. */
+.history-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 14px 0 20px;
+  font-size: 21px;
+}
+
+/* Each battle card is separated from the next. */
+#battle-log {
+  display: grid;
+  gap: 18px;
+}
+
+.battle-card {
+  padding: 18px 20px;
+  border: 2px solid #888;
+  border-radius: 5px;
+}
+
+/* Result text, such as "charizard wins!" or "It's a tie!". */
+.battle-result {
+  margin: 0 0 14px;
+  font-size: 27px;
+  font-weight: bold;
+}
+
+/* Show both Pokemon side by side*/
+.pokemon-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+/* Sprite image beside its information. */
+.pokemon {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-width: 0;
+}
+
+.pokemon img {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  border: 1px solid #aaa;
+}
+
+/* Name, types, and BST. */
+.pokemon-info {
+  min-width: 0;
+  line-height: 1.4;
+}
+
+.pokemon-name {
+  margin-bottom: 2px;
+  font-size: 22px;
+  font-weight: bold;
+  text-transform: lowercase;
+}
+
+.types {
+  text-transform: lowercase;
+}
+
+/* Put each Remove button at the lower right of its card. */
+.remove-button {
+  display: block;
+  margin: 16px 0 0 auto;
+}
