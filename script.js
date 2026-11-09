@@ -268,10 +268,7 @@ function createPokemonElement(pokemon, isWinner) {
   return section;
 }
 
-// ---------------------------------------------------------------------------
-// STEP 8: Small helper functions.
-// ---------------------------------------------------------------------------
-
+// helper functions
 function showMessage(text) {
   /*
   textContent treats text as text, not HTML.
