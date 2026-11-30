@@ -106,13 +106,13 @@ async function getPokemon(name) {
   const response = await fetch(url);
 
 
-  if (!response.ok) {
+if (!response.ok) {
 
-    return {
-      found: false,
-      requestedName: name
-    };
-  }
+return {
+  found: false,
+  requestedName: name
+  };
+}
 
   const data = await response.json();
 
